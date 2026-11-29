@@ -1,9 +1,9 @@
 package design_patterns.structural.decorator.hoteRoomlExample;
 
-public abstract class RoomDecorator implements Room {
-    protected Room room;
+public abstract class RoomDecorator implements design.Room {
+    protected design.Room room;
 
-    public RoomDecorator(Room room) {
+    public RoomDecorator(design.Room room) {
         this.room = room;
     }
 
