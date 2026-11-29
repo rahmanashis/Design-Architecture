@@ -1,4 +1,4 @@
-package week_1.structural.decorator.hoteRoomlExample;
+package design-patterns.structural.decorator.hoteRoomlExample;
 
 public interface Room {
     String getDescription();
