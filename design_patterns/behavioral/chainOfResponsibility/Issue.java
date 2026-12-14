@@ -1,4 +1,4 @@
-package week_1.behavioral.chainOfResponsibility;
+package design_patterns.behavioral.chainOfResponsibility;
 
 public class Issue {
     private String priority;
