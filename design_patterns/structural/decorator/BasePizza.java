@@ -2,6 +2,13 @@ package design_patterns.structural.decorator;
 
 import java.util.logging.Logger;
 
+/*
+public interface BasePizza {
+    int getCost();
+    String getDescription();
+}
+ */
+
 public abstract class BasePizza {
     private static final Logger LOGGER = Logger.getLogger(BasePizza.class.getName());
 
