@@ -60,11 +60,7 @@ class BankingFacade {
         accountService.getAccountDetails(accountId);
     }
 
-    public void transferFunds(
-            String fromAccount,
-            String toAccount,
-            double amount
-    ) {
+    public void transferFunds(String fromAccount,String toAccount,double amount){
         transferService.transferFunds(
                 fromAccount,
                 toAccount,
@@ -72,11 +68,7 @@ class BankingFacade {
         );
     }
 
-    public void payBill(
-            String accountId,
-            String billId,
-            double amount
-    ) {
+    public void payBill(String accountId, String billId,double amount) {
         billPaymentService.payBill(
                 accountId,
                 billId,
