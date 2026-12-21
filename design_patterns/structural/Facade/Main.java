@@ -79,6 +79,24 @@ class RecommendationService {
     }
 }
 
+//Shipping service subsystem
+class ShippingService {
+
+    public String getShippingInfo(String product) {
+
+        return "Shipping info for " + product;
+    }
+}
+
+//Notification service subsystem
+class NotificationService {
+
+    public void sendNotification(String message) {
+
+        System.out.println("Notification: " + message);
+    }
+}
+
 //Create the Facade class
 class ShoppingFacade {
 
@@ -87,6 +105,8 @@ class ShoppingFacade {
     private PricingService pricingService;
     private DiscountService discountService;
     private RecommendationService recommendationService;
+    private ShippingService shippingService;
+    private NotificationService notificationService;
 
     // Initialize all subsystems
     ShoppingFacade() {
@@ -96,7 +116,21 @@ class ShoppingFacade {
         pricingService = new PricingService();
         discountService = new DiscountService();
         recommendationService = new RecommendationService();
+        shippingService = new ShippingService();
+        notificationService = new NotificationService();
     }
+
+    /*
+    public ShoppingFacade() {
+    this.productService = new ProductService();
+    this.inventoryService = new InventoryService();
+    this.pricingService = new PricingService();
+    this.discountService = new DiscountService();
+    this.recommendationService = new RecommendationService();
+    this.shippingService = new ShippingService();
+    this.notificationService = new NotificationService();
+    }*/
+
 
     // One simplified method for the Client
     public void showCategoryPage(String category) {
@@ -140,6 +174,13 @@ class ShoppingFacade {
                 recommendationService.getRecommendations(category);
 
         System.out.println(recommendation);
+
+        // 4. Send notification
+        notificationService.sendNotification("Recommendations for " + category);
+
+        // 5. Get shipping info
+        String shippingInfo = shippingService.getShippingInfo(category);
+        System.out.println(shippingInfo);
     }
 }
 
