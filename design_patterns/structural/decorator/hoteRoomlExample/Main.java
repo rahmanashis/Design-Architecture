@@ -4,9 +4,21 @@ import week_1.structural.decorator.hoteRoomlExample.Room;-pattern.decorator.hote
 
 public class Main {
     public static void main(String[] args) {
-        design.Room basicRoom = new design_patterns.structural.decorator.hoteRoomlExample.BasicRoom();
-        System.out.println("Description: " + basicRoom.getDescription());
-        System.out.println("Cost: " + basicRoom.getCost());
+        Room room = new BasicRoom();
+        System.out.println("Cost of Basic Room: " + room.getCost());
+        System.out.println("Description of Basic Room: " + room.getDescription());
+
+        room = new ExtraBedRoom(room);
+        System.out.println("Cost of Extra Bed Room: " + room.getCost());
+        System.out.println("Description of Extra Bed Room: " + room.getDescription());
+
+        room= new SeaViewRoom(room);
+        System.out.println("Cost of Sea View Room: " + room.getCost());
+        System.out.println("Description of Sea View Room: " + room.getDescription());
+
+        room = new MiniBarRoom(room);
+        System.out.println("Cost of Mini Bar Room: " + room.getCost());
+        System.out.println("Description of Mini Bar Room: " + room.getDescription());
 
         design.Room extraBedRoom = new design_patterns.structural.decorator.hoteRoomlExample.ExtraBedRoom(basicRoom);
         System.out.println("Description: " + extraBedRoom.getDescription());
