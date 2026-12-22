@@ -19,7 +19,7 @@ public class Main {
         gbc4.setName("Bot4");
         GameBotCharacters gbc5 = gbc1.customizedClone();
         gbc5.setName("Bot5");
-        List<String> weapons = gbc5.getWeapons();
+        List<String> weapons = gbc5.getWeapons(); //extract getter method in a variable
         weapons.add("Sniper");
 
         System.out.println(gbc1);
